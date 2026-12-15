@@ -104,7 +104,7 @@ entries:
           url: https://airflow.apache.org/docs/apache-airflow/2.9.3/_images/code.png
     apiVersion: v2
     appVersion: 2.9.3
-    created: "2026-12-14T10:42:46.257539256Z"
+    created: "2026-12-15T01:58:37.416219704Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -133,7 +133,7 @@ entries:
   amd-gpu:
   - apiVersion: v2
     appVersion: 1.31.0.6
-    created: "2026-12-14T10:42:46.261036024Z"
+    created: "2026-12-15T01:58:37.421372518Z"
     dependencies:
     - condition: nfd.enabled
       name: node-feature-discovery
@@ -160,7 +160,7 @@ entries:
     version: 0.19.0-moreh.1
   - apiVersion: v2
     appVersion: 1.25.2.8
-    created: "2026-12-14T10:42:46.259201242Z"
+    created: "2026-12-15T01:58:37.419342577Z"
     dependencies:
     - condition: nfd.enabled
       name: node-feature-discovery
@@ -188,7 +188,7 @@ entries:
   artifact:
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.273920634Z"
+    created: "2026-12-15T01:58:37.433330854Z"
     digest: 640c33edbbca0b542ee237e213360a6eceb4f74412707eaefaed99b20b8f142f
     home: https://github.com/moreh-dev/artifact
     name: artifact
@@ -201,7 +201,7 @@ entries:
   artifact-keeper:
   - apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-14T10:42:46.273488007Z"
+    created: "2026-12-15T01:58:37.432894429Z"
     description: Enterprise artifact registry supporting 45+ package formats
     digest: 75c19580f83bd687086394e93936a1b48a00af93f261cab6ab73b3ddf583254e
     home: https://artifactkeeper.com
@@ -221,7 +221,7 @@ entries:
     version: 1.9.9
   - apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-14T10:42:46.269133135Z"
+    created: "2026-12-15T01:58:37.428001618Z"
     description: Enterprise artifact registry supporting 45+ package formats
     digest: 020ec5fc82f3478e5739e4332ab669db18dbcdf13389053a1a7a5feed70d2f99
     home: https://artifactkeeper.com
@@ -241,7 +241,7 @@ entries:
     version: 1.9.8
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-14T10:42:46.263316495Z"
+    created: "2026-12-15T01:58:37.423518601Z"
     description: Enterprise artifact registry supporting 45+ package formats
     digest: 7501e5f8e8b5f9ffd6a89a29c762d551071618951a880229c378b13d745938ce
     home: https://artifactkeeper.com
@@ -262,7 +262,7 @@ entries:
   base:
   - apiVersion: v2
     appVersion: 1.25.4
-    created: "2026-12-14T10:42:46.280535446Z"
+    created: "2026-12-15T01:58:37.439756882Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
     digest: da6fbecf71b1e67e3c06c6a5d4c288cf83bbf2dd3f6271586cce552d2581f390
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -276,7 +276,7 @@ entries:
     version: 1.25.4
   - apiVersion: v2
     appVersion: 1.24.3
-    created: "2026-12-14T10:42:46.277115891Z"
+    created: "2026-12-15T01:58:37.435957882Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
     digest: 4e7c944f5737b4b5e9fe2e622c213f3e1940657ad003b60ab60455d3298adf3f
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -298,7 +298,7 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: v1.19.0
-    created: "2026-12-14T10:42:46.288094586Z"
+    created: "2026-12-15T01:58:37.448097109Z"
     description: A Helm chart for cert-manager
     digest: b581634069151fce8073d0e08d454e712daf7f9bfb9df00b35d5fdcba01936b8
     home: https://cert-manager.io
@@ -322,7 +322,7 @@ entries:
   fortigate-exporter:
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-12-14T10:42:46.288726841Z"
+    created: "2026-12-15T01:58:37.448685665Z"
     description: A Helm chart for Kubernetes
     digest: 4ddb395141242b9ec68cb63b5ebdff511ce0df9249e8b721dad427502f0a08a1
     name: fortigate-exporter
@@ -333,7 +333,7 @@ entries:
   gateway:
   - apiVersion: v2
     appVersion: 1.25.4
-    created: "2026-12-14T10:42:46.290412737Z"
+    created: "2026-12-15T01:58:37.450400023Z"
     description: Helm chart for deploying Istio gateways
     digest: 67feaf4cf5d6744cfbce67a1e479e3d436a59e964dc063d9ec0ca80c51f20655
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -349,7 +349,7 @@ entries:
     version: 1.25.4
   - apiVersion: v2
     appVersion: 1.24.3
-    created: "2026-12-14T10:42:46.289570594Z"
+    created: "2026-12-15T01:58:37.449533324Z"
     description: Helm chart for deploying Istio gateways
     digest: a8f6b6e38bd66a44749b8f43412e53b648667c77e89762f2c8d29ae7a8919253
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -366,7 +366,7 @@ entries:
   gateway-api:
   - apiVersion: v2
     appVersion: v1.3.0
-    created: "2026-12-14T10:42:46.303693703Z"
+    created: "2026-12-15T01:58:37.46336884Z"
     description: Kubernetes Gateway API
     digest: fe30ba6f17b67f00de1fda2facbcc46e77e2204e80f3523092a9007561ce8865
     home: https://gateway-api.sigs.k8s.io/
@@ -379,7 +379,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-12-14T10:42:46.296976107Z"
+    created: "2026-12-15T01:58:37.457056723Z"
     description: Kubernetes Gateway API
     digest: 117837038436b2f6248bc47467be006f267d4175fc6469f52b30d86fbe043e78
     name: gateway-api
@@ -390,7 +390,7 @@ entries:
   gpu-operator-charts:
   - apiVersion: v2
     appVersion: v1.4.0
-    created: "2026-12-14T10:42:46.311860027Z"
+    created: "2026-12-15T01:58:37.471657007Z"
     dependencies:
     - condition: node-feature-discovery.enabled
       name: node-feature-discovery
@@ -434,7 +434,7 @@ entries:
           url: https://github.com/grafana/grafana
     apiVersion: v2
     appVersion: 11.6.1
-    created: "2026-12-14T10:42:46.31547805Z"
+    created: "2026-12-15T01:58:37.475430097Z"
     description: The leading tool for querying and visualizing time series and metrics.
     digest: 6c0e8435a5b3192caa76e56e144908dced3be5e03cab1de9efb7f83b91886b9b
     home: https://grafana.com
@@ -467,7 +467,7 @@ entries:
   harbor:
   - apiVersion: v1
     appVersion: 2.10.0
-    created: "2026-12-14T10:42:46.320009799Z"
+    created: "2026-12-15T01:58:37.480794123Z"
     description: An open source trusted cloud native registry that stores, signs,
       and scans content
     digest: a0ae2ebd3b2bdde809090558d61e2c0b9a4984f09e70a2a874504c3815b346e4
@@ -494,7 +494,7 @@ entries:
   heimdall:
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-14T10:42:46.35967691Z"
+    created: "2026-12-15T01:58:37.520310869Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -511,7 +511,7 @@ entries:
     version: v0.11.0
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T10:42:46.357673191Z"
+    created: "2026-12-15T01:58:37.518289367Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -528,7 +528,7 @@ entries:
     version: v0.10.0
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:46.38190035Z"
+    created: "2026-12-15T01:58:37.542116518Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -545,7 +545,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.0
-    created: "2026-12-14T10:42:46.379238474Z"
+    created: "2026-12-15T01:58:37.539939565Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -562,7 +562,7 @@ entries:
     version: v0.8.0
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-12-14T10:42:46.37709735Z"
+    created: "2026-12-15T01:58:37.537706932Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -579,7 +579,7 @@ entries:
     version: v0.7.0
   - apiVersion: v2
     appVersion: v0.7.0-rc.1
-    created: "2026-12-14T10:42:46.374877232Z"
+    created: "2026-12-15T01:58:37.534079034Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -596,7 +596,7 @@ entries:
     version: v0.7.0-rc.1
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-12-14T10:42:46.371418725Z"
+    created: "2026-12-15T01:58:37.531980931Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -613,7 +613,7 @@ entries:
     version: v0.6.0
   - apiVersion: v2
     appVersion: v0.5.1
-    created: "2026-12-14T10:42:46.369502449Z"
+    created: "2026-12-15T01:58:37.530078651Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -630,7 +630,7 @@ entries:
     version: v0.5.1
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.367740559Z"
+    created: "2026-12-15T01:58:37.528277242Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -647,7 +647,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.366023751Z"
+    created: "2026-12-15T01:58:37.525609984Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -664,7 +664,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.364312673Z"
+    created: "2026-12-15T01:58:37.523072798Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -681,7 +681,7 @@ entries:
     version: v0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.361120807Z"
+    created: "2026-12-15T01:58:37.521626233Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -698,7 +698,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.355525115Z"
+    created: "2026-12-15T01:58:37.514456887Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -715,8 +715,21 @@ entries:
     version: v0.1.0
   heimdall-aigateway-crd:
   - apiVersion: v2
+    appVersion: v0.24.1
+    created: "2026-12-15T01:58:37.48998013Z"
+    description: Heimdall AI Gateway CRDs
+    digest: ec7575e1f86efde8e9ad38f54d3cbe6c2d38502421b32e28ef51c22d84b5af09
+    home: https://github.com/moreh-dev/aigateway
+    name: heimdall-aigateway-crd
+    sources:
+    - https://github.com/moreh-dev/aigateway/tree/main/deploy/helm/heimdall-aigateway-crd
+    type: application
+    urls:
+    - charts/heimdall-aigateway-crd-v0.24.1.tgz
+    version: v0.24.1
+  - apiVersion: v2
     appVersion: v0.24.0
-    created: "2026-12-14T10:42:46.329486725Z"
+    created: "2026-12-15T01:58:37.489652346Z"
     description: Heimdall AI Gateway CRDs
     digest: e1093d1acee33e7cb950d57721e5543e146db0f2983b43eb1336188a6702d46f
     home: https://github.com/moreh-dev/aigateway
@@ -729,7 +742,7 @@ entries:
     version: v0.24.0
   - apiVersion: v2
     appVersion: v0.23.0
-    created: "2026-12-14T10:42:46.329160582Z"
+    created: "2026-12-15T01:58:37.489261132Z"
     description: Heimdall AI Gateway CRDs
     digest: 083b366369cf994f0b37bdd4bed249c0d385a96e442aebf33decc62a8ba1cbe1
     home: https://github.com/moreh-dev/aigateway
@@ -742,7 +755,7 @@ entries:
     version: v0.23.0
   - apiVersion: v2
     appVersion: v0.22.0
-    created: "2026-12-14T10:42:46.328793007Z"
+    created: "2026-12-15T01:58:37.488051129Z"
     description: Heimdall AI Gateway CRDs
     digest: 7ff23c172e77c59e464f2fd8521c773e5962d52a39e65e856ab730f1a21e9007
     home: https://github.com/moreh-dev/aigateway
@@ -755,7 +768,7 @@ entries:
     version: v0.22.0
   - apiVersion: v2
     appVersion: v0.21.0
-    created: "2026-12-14T10:42:46.32837488Z"
+    created: "2026-12-15T01:58:37.4871215Z"
     description: Heimdall AI Gateway CRDs
     digest: 1f6de8a0d163def717d9d6042a536c63d2285ce2ca9db5c7758bb82ad169be5a
     home: https://github.com/moreh-dev/aigateway
@@ -768,7 +781,7 @@ entries:
     version: v0.21.0
   - apiVersion: v2
     appVersion: v0.20.12
-    created: "2026-12-14T10:42:46.324693135Z"
+    created: "2026-12-15T01:58:37.484916236Z"
     description: Heimdall AI Gateway CRDs
     digest: 08b587f879c45571363527bf12438934e017c6ea5c34ce2a206b5d20d8b9bfd5
     home: https://github.com/moreh-dev/aigateway
@@ -781,7 +794,7 @@ entries:
     version: v0.20.12
   - apiVersion: v2
     appVersion: v0.20.11
-    created: "2026-12-14T10:42:46.324430724Z"
+    created: "2026-12-15T01:58:37.484688164Z"
     description: Heimdall AI Gateway CRDs
     digest: 19704b632b368e13a252c0578a085a427f4a7f705090fbc66a17cb03f80d403a
     home: https://github.com/moreh-dev/aigateway
@@ -794,7 +807,7 @@ entries:
     version: v0.20.11
   - apiVersion: v2
     appVersion: v0.20.10
-    created: "2026-12-14T10:42:46.324171314Z"
+    created: "2026-12-15T01:58:37.484443671Z"
     description: Heimdall AI Gateway CRDs
     digest: cf2ddcb35ca6a1721a7d7c4864c8f49b016b4bbe5f06fd065f67969ba4aa1222
     home: https://github.com/moreh-dev/aigateway
@@ -807,7 +820,7 @@ entries:
     version: v0.20.10
   - apiVersion: v2
     appVersion: v0.20.9
-    created: "2026-12-14T10:42:46.327162673Z"
+    created: "2026-12-15T01:58:37.486888277Z"
     description: Heimdall AI Gateway CRDs
     digest: df93aba64b90b7733214d944b8da5dd6fe94eaf1e3acf32b9f6a065dba861a58
     home: https://github.com/moreh-dev/aigateway
@@ -820,7 +833,7 @@ entries:
     version: v0.20.9
   - apiVersion: v2
     appVersion: v0.20.8
-    created: "2026-12-14T10:42:46.326823339Z"
+    created: "2026-12-15T01:58:37.486630575Z"
     description: Heimdall AI Gateway CRDs
     digest: 673ae6c766b474a4d1b9f1085f8646e1bd7b360d0f5c1f16517593d53557909f
     home: https://github.com/moreh-dev/aigateway
@@ -833,7 +846,7 @@ entries:
     version: v0.20.8
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-14T10:42:46.32633124Z"
+    created: "2026-12-15T01:58:37.486359402Z"
     description: Heimdall AI Gateway CRDs
     digest: 95d3754399fb501999307336d9f628c37cf538572df0d5894504c5eb38961375
     home: https://github.com/moreh-dev/aigateway
@@ -846,7 +859,7 @@ entries:
     version: v0.20.7
   - apiVersion: v2
     appVersion: v0.20.6
-    created: "2026-12-14T10:42:46.326060679Z"
+    created: "2026-12-15T01:58:37.486113559Z"
     description: Heimdall AI Gateway CRDs
     digest: c042f9eb15117bc5d93da623be971eb449de9b38ef2a09df6cc5d2cf91d912c5
     home: https://github.com/moreh-dev/aigateway
@@ -859,7 +872,7 @@ entries:
     version: v0.20.6
   - apiVersion: v2
     appVersion: v0.20.5
-    created: "2026-12-14T10:42:46.325789158Z"
+    created: "2026-12-15T01:58:37.485879847Z"
     description: Heimdall AI Gateway CRDs
     digest: 7311e23e767efc7128b6621726a7a6948bc989929b02221212dfa911a8878263
     home: https://github.com/moreh-dev/aigateway
@@ -872,7 +885,7 @@ entries:
     version: v0.20.5
   - apiVersion: v2
     appVersion: v0.20.4
-    created: "2026-12-14T10:42:46.325515127Z"
+    created: "2026-12-15T01:58:37.485636804Z"
     description: Heimdall AI Gateway CRDs
     digest: 96700b67f1595a2cb580b02009692e3c5ba2a94d34b7b227fa30f88734510f80
     home: https://github.com/moreh-dev/aigateway
@@ -885,7 +898,7 @@ entries:
     version: v0.20.4
   - apiVersion: v2
     appVersion: v0.20.3
-    created: "2026-12-14T10:42:46.325247587Z"
+    created: "2026-12-15T01:58:37.485392332Z"
     description: Heimdall AI Gateway CRDs
     digest: ea940512c8d21048fb6d0d4b2fc469a4a2759006e979013c407127ce85138915
     home: https://github.com/moreh-dev/aigateway
@@ -898,7 +911,7 @@ entries:
     version: v0.20.3
   - apiVersion: v2
     appVersion: v0.20.2
-    created: "2026-12-14T10:42:46.324968916Z"
+    created: "2026-12-15T01:58:37.485163299Z"
     description: Heimdall AI Gateway CRDs
     digest: ff379a294451e9ae2c564d1995773b7eeca62adcd7c8a05510e2407c236c8203
     home: https://github.com/moreh-dev/aigateway
@@ -911,7 +924,7 @@ entries:
     version: v0.20.2
   - apiVersion: v2
     appVersion: v0.20.1
-    created: "2026-12-14T10:42:46.323902133Z"
+    created: "2026-12-15T01:58:37.484200599Z"
     description: Heimdall AI Gateway CRDs
     digest: b2ca80e9a48759b31106964e24ce6f781522667c4895f7ff0ea44ff5f07dcb29
     home: https://github.com/moreh-dev/aigateway
@@ -924,7 +937,7 @@ entries:
     version: v0.20.1
   - apiVersion: v2
     appVersion: v0.20.0
-    created: "2026-12-14T10:42:46.323631573Z"
+    created: "2026-12-15T01:58:37.483966256Z"
     description: Heimdall AI Gateway CRDs
     digest: dbbe521fed56d789bb6b3f946855fc0f80d147006f86ec86c3955286176cea98
     home: https://github.com/moreh-dev/aigateway
@@ -937,7 +950,7 @@ entries:
     version: v0.20.0
   - apiVersion: v2
     appVersion: v0.20.0-rc.1
-    created: "2026-12-14T10:42:46.323362512Z"
+    created: "2026-12-15T01:58:37.483730504Z"
     description: Heimdall AI Gateway CRDs
     digest: c6e704e6f7061f8eafe9e6e793dcc7fd76b05dce753151554f6ca89f4f9bcec6
     home: https://github.com/moreh-dev/aigateway
@@ -950,7 +963,7 @@ entries:
     version: v0.20.0-rc.1
   - apiVersion: v2
     appVersion: v0.19.0
-    created: "2026-12-14T10:42:46.32305893Z"
+    created: "2026-12-15T01:58:37.483494861Z"
     description: Heimdall AI Gateway CRDs
     digest: a42c2da9c372d1048071c2a807c66597f9c647e1962da5601a4256a4d4edf109
     home: https://github.com/moreh-dev/aigateway
@@ -963,7 +976,7 @@ entries:
     version: v0.19.0
   - apiVersion: v2
     appVersion: v0.19.0-rc.1
-    created: "2026-12-14T10:42:46.322778109Z"
+    created: "2026-12-15T01:58:37.483255369Z"
     description: Heimdall AI Gateway CRDs
     digest: 36f3af65d476795ea2bd7d2c45c97cc85795314753133e5b5012edd134f73dc1
     home: https://github.com/moreh-dev/aigateway
@@ -976,7 +989,7 @@ entries:
     version: v0.19.0-rc.1
   - apiVersion: v2
     appVersion: v0.18.0
-    created: "2026-12-14T10:42:46.322501278Z"
+    created: "2026-12-15T01:58:37.483018886Z"
     description: Heimdall AI Gateway CRDs
     digest: 1f4ebab5fb9a7bfeea5573bc583cab11cd6712510bbb7cce459787c4a5dbb4a7
     home: https://github.com/moreh-dev/aigateway
@@ -989,7 +1002,7 @@ entries:
     version: v0.18.0
   - apiVersion: v2
     appVersion: v0.17.1
-    created: "2026-12-14T10:42:46.322231777Z"
+    created: "2026-12-15T01:58:37.482777354Z"
     description: Heimdall AI Gateway CRDs
     digest: 7f427ae5e833ca4d9075b2cc31a64b0365e6a3f83dadfe1d864b734ea2eb7c09
     home: https://github.com/moreh-dev/aigateway
@@ -1002,7 +1015,7 @@ entries:
     version: v0.17.1
   - apiVersion: v2
     appVersion: v0.17.0
-    created: "2026-12-14T10:42:46.321937956Z"
+    created: "2026-12-15T01:58:37.482525431Z"
     description: Heimdall AI Gateway CRDs
     digest: fa3ff81c24f36ee9c561ccddaf05928f8ab90823cf65938935138de5475794da
     home: https://github.com/moreh-dev/aigateway
@@ -1015,7 +1028,7 @@ entries:
     version: v0.17.0
   - apiVersion: v2
     appVersion: v0.16.0
-    created: "2026-12-14T10:42:46.321672035Z"
+    created: "2026-12-15T01:58:37.482267449Z"
     description: Heimdall AI Gateway CRDs
     digest: df4a4bd66390fd46ace46899dbc0223ceb778cc5f61baf6f11b689eaa84d9478
     home: https://github.com/moreh-dev/aigateway
@@ -1028,7 +1041,7 @@ entries:
     version: v0.16.0
   - apiVersion: v2
     appVersion: v0.15.0
-    created: "2026-12-14T10:42:46.321398624Z"
+    created: "2026-12-15T01:58:37.482017356Z"
     description: Heimdall AI Gateway CRDs
     digest: 2bf8d1f5043a742954713dcc12649f4166b8090d006dfbe62bfe13f77101aa98
     home: https://github.com/moreh-dev/aigateway
@@ -1041,7 +1054,7 @@ entries:
     version: v0.15.0
   - apiVersion: v2
     appVersion: v0.13.0
-    created: "2026-12-14T10:42:46.321132064Z"
+    created: "2026-12-15T01:58:37.481783923Z"
     description: Heimdall AI Gateway CRDs
     digest: 28ec45b1fd4aaac02eb252837b12ab1836d863b2d5b7e0ed2d77effd62670514
     home: https://github.com/moreh-dev/aigateway
@@ -1054,7 +1067,7 @@ entries:
     version: v0.13.0
   - apiVersion: v2
     appVersion: v0.12.0
-    created: "2026-12-14T10:42:46.320853973Z"
+    created: "2026-12-15T01:58:37.481555801Z"
     description: Heimdall AI Gateway CRDs
     digest: b7a57603e939cb48ffb95a6cf7662775aed7fd969109fa32df0d2afa1cbcf0a4
     home: https://github.com/moreh-dev/aigateway
@@ -1067,7 +1080,7 @@ entries:
     version: v0.12.0
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-14T10:42:46.320581842Z"
+    created: "2026-12-15T01:58:37.481300328Z"
     description: Heimdall AI Gateway CRDs
     digest: 59336a1beb28420f4ba253233f89d4624c2e7ccc4ed0f148a460f911468739bb
     home: https://github.com/moreh-dev/aigateway
@@ -1080,7 +1093,7 @@ entries:
     version: v0.11.0
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T10:42:46.320320322Z"
+    created: "2026-12-15T01:58:37.481068886Z"
     description: Heimdall AI Gateway CRDs
     digest: 2ebe14ad678030ed2e6ff160676943901d2f108c1ad3ce822f87a08b64376dc5
     home: https://github.com/moreh-dev/aigateway
@@ -1093,7 +1106,7 @@ entries:
     version: v0.10.0
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:46.331195782Z"
+    created: "2026-12-15T01:58:37.491570316Z"
     description: Heimdall AI Gateway CRDs
     digest: 6087712f244f3cc9bf889f9ce545c378a4fbc5fa7d95a262220bdaf9e325aeb7
     home: https://github.com/moreh-dev/aigateway
@@ -1106,7 +1119,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.0
-    created: "2026-12-14T10:42:46.330939152Z"
+    created: "2026-12-15T01:58:37.491334594Z"
     description: Heimdall AI Gateway CRDs
     digest: cd362b545dff9ac3c872b2c8c0ca5fefb306b7847bb0e84db1e4e95cd5967308
     home: https://github.com/moreh-dev/aigateway
@@ -1119,7 +1132,7 @@ entries:
     version: v0.8.0
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-12-14T10:42:46.330678872Z"
+    created: "2026-12-15T01:58:37.491109631Z"
     description: Heimdall AI Gateway CRDs
     digest: 72a34a2d218321e4021ff669fe8b21564e1560df4cdc71fe72ada3a086fd047e
     home: https://github.com/moreh-dev/aigateway
@@ -1132,7 +1145,7 @@ entries:
     version: v0.7.0
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-12-14T10:42:46.330439722Z"
+    created: "2026-12-15T01:58:37.490896169Z"
     description: Heimdall AI Gateway CRDs
     digest: 06d34f561fb7e9cdcb671b4e6ea84912b774d441d747acab44541d303760c1bc
     home: https://github.com/moreh-dev/aigateway
@@ -1145,7 +1158,7 @@ entries:
     version: v0.6.0
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.330213843Z"
+    created: "2026-12-15T01:58:37.490667357Z"
     description: Heimdall AI Gateway CRDs
     digest: 53ccf00da83499d168601dd1e3fac4136d4ba0b873bd0b4ac85bc0206396eb9d
     home: https://github.com/moreh-dev/aigateway
@@ -1158,7 +1171,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.329972194Z"
+    created: "2026-12-15T01:58:37.490414154Z"
     description: Heimdall AI Gateway CRDs
     digest: fb33ebd6c4e60793f0c1b595052252216f9c36117535cc6e92210c6a3f7252fc
     home: https://github.com/moreh-dev/aigateway
@@ -1171,7 +1184,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.4.0-rc.1
-    created: "2026-12-14T10:42:46.329735924Z"
+    created: "2026-12-15T01:58:37.490205532Z"
     description: Heimdall AI Gateway CRDs
     digest: 04f340f54547e82fc1c7e25c4440a967cafee5086478532728ba6999b45d622b
     home: https://github.com/moreh-dev/aigateway
@@ -1185,7 +1198,7 @@ entries:
   heimdall-crd:
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-14T10:42:46.334914229Z"
+    created: "2026-12-15T01:58:37.494349006Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: c65b359b44bf64b390b20d66300b80e9f76a06c3c63d0afe70e8f7513f0e2332
     home: https://github.com/moreh-dev/heimdall
@@ -1198,7 +1211,7 @@ entries:
     version: v0.11.0
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T10:42:46.332977923Z"
+    created: "2026-12-15T01:58:37.493119593Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: dc3a427facb5e91e3f445c080b8b8c39dfbb84381739c416eec47612799b0fe5
     home: https://github.com/moreh-dev/heimdall
@@ -1211,7 +1224,7 @@ entries:
     version: v0.10.0
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:46.344077782Z"
+    created: "2026-12-15T01:58:37.505670865Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 3cf275f134e80b795bcf723ffab7e848bdba4e49ecc177b610c3f15e44938a93
     home: https://github.com/moreh-dev/heimdall
@@ -1224,7 +1237,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.0
-    created: "2026-12-14T10:42:46.341633265Z"
+    created: "2026-12-15T01:58:37.50331994Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 9ec00fcf6a1c9ad8625d2e2847d6146f536373437e3e23a51a8112abce8a24f7
     home: https://github.com/moreh-dev/heimdall
@@ -1237,7 +1250,7 @@ entries:
     version: v0.8.0
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-12-14T10:42:46.340645466Z"
+    created: "2026-12-15T01:58:37.502280269Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: c58e1bd9be4b5215b01827e20cc27e9d9a75f2c878160aea9da1226fb80ee0c1
     home: https://github.com/moreh-dev/heimdall
@@ -1250,7 +1263,7 @@ entries:
     version: v0.7.0
   - apiVersion: v2
     appVersion: v0.7.0-rc.1
-    created: "2026-12-14T10:42:46.339743871Z"
+    created: "2026-12-15T01:58:37.501254158Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 5112e2212569e78541219da658264ba7ad74bc24964721d3a040a7e710fcdc95
     home: https://github.com/moreh-dev/heimdall
@@ -1263,7 +1276,7 @@ entries:
     version: v0.7.0-rc.1
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-12-14T10:42:46.338886277Z"
+    created: "2026-12-15T01:58:37.500169307Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 053df83b1c782d3550901ffec2c3230036e553d9e3eb972d3e8450134ec49d67
     home: https://github.com/moreh-dev/heimdall
@@ -1276,7 +1289,7 @@ entries:
     version: v0.6.0
   - apiVersion: v2
     appVersion: v0.5.1
-    created: "2026-12-14T10:42:46.338017422Z"
+    created: "2026-12-15T01:58:37.499163106Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 43d943520d945a919620dd3bb0d7742be7c7d5272b06aae47ea114eecefb3db1
     home: https://github.com/moreh-dev/heimdall
@@ -1289,7 +1302,7 @@ entries:
     version: v0.5.1
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.337153258Z"
+    created: "2026-12-15T01:58:37.498162146Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 4d4999fee2cbea1b77bc584329f7e0e3c9228c56bc139daf4d6165970b9133cf
     home: https://github.com/moreh-dev/heimdall
@@ -1302,7 +1315,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.336357477Z"
+    created: "2026-12-15T01:58:37.497056344Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 89d5c0aa07c51be24f154078cdccc0458fb78dfc0d0ee5c9551fb0ef28d352ea
     home: https://github.com/moreh-dev/heimdall
@@ -1315,7 +1328,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.332103208Z"
+    created: "2026-12-15T01:58:37.492291844Z"
     description: Heimdall; AI Gateway operator for MIF
     digest: 5e998a9d4071480336d0cfead07ebb60ce90eef39e9f9b22f861ed235b2b8814
     home: https://github.com/moreh-dev/heimdall
@@ -1329,7 +1342,7 @@ entries:
   heimdall-inference-scheduler:
   - apiVersion: v2
     appVersion: v0.9.2
-    created: "2026-12-14T10:42:46.352205034Z"
+    created: "2026-12-15T01:58:37.513045552Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1346,7 +1359,7 @@ entries:
     version: v0.9.2
   - apiVersion: v2
     appVersion: v0.9.1
-    created: "2026-12-14T10:42:46.350062149Z"
+    created: "2026-12-15T01:58:37.511146882Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1363,7 +1376,7 @@ entries:
     version: v0.9.1
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:46.348103332Z"
+    created: "2026-12-15T01:58:37.509369404Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1380,7 +1393,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.1
-    created: "2026-12-14T10:42:46.346121363Z"
+    created: "2026-12-15T01:58:37.507568605Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1400,7 +1413,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.395687516Z"
+    created: "2026-12-15T01:58:37.556383228Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1425,7 +1438,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.392717648Z"
+    created: "2026-12-15T01:58:37.552933132Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1450,7 +1463,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-14T10:42:46.390141496Z"
+    created: "2026-12-15T01:58:37.551002941Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1475,7 +1488,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.388622146Z"
+    created: "2026-12-15T01:58:37.549392805Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1500,7 +1513,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.387116306Z"
+    created: "2026-12-15T01:58:37.547686417Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1526,7 +1539,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.385490362Z"
+    created: "2026-12-15T01:58:37.544989848Z"
     description: Hermod CRDs for LLM artifact lifecycle management
     digest: e2299c0f1c921d68561cb6cd89437e1302b1cb4ed34e8abdf2b8ad7b64e1d423
     home: https://github.com/moreh-dev/hermod
@@ -1544,7 +1557,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.384867627Z"
+    created: "2026-12-15T01:58:37.543737535Z"
     description: Hermod CRDs for LLM artifact lifecycle management
     digest: 4dcfa4150ee581f5a54ffc5ce34ab749255f279a5de28d36ec23236e410eadf2
     home: https://github.com/moreh-dev/hermod
@@ -1562,7 +1575,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-14T10:42:46.384305555Z"
+    created: "2026-12-15T01:58:37.543181309Z"
     description: Hermod CRDs for LLM artifact lifecycle management
     digest: 719a7e84a6012b68b08738d3f66de8fb3222022335f23f8d0bab6ae5be833f80
     home: https://github.com/moreh-dev/hermod
@@ -1580,7 +1593,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.383862987Z"
+    created: "2026-12-15T01:58:37.542824775Z"
     description: Hermod CRDs for LLM artifact lifecycle management
     digest: 7933440369ebfc7fdeac53b3f96eec4b14aaca54c3836c6c9840341935973728
     home: https://github.com/moreh-dev/hermod
@@ -1598,7 +1611,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.382835107Z"
+    created: "2026-12-15T01:58:37.542470152Z"
     description: Hermod CRDs for LLM artifact lifecycle management
     digest: 81736ed49b0b00020cfbfa26de8dea2f579b7df16a27094d480a063221f7cba6
     home: https://github.com/moreh-dev/hermod
@@ -1615,7 +1628,7 @@ entries:
   istiod:
   - apiVersion: v2
     appVersion: 1.25.4
-    created: "2026-12-14T10:42:46.39983811Z"
+    created: "2026-12-15T01:58:37.560283969Z"
     description: Helm chart for istio control plane
     digest: 5783362e3d5c54f760e901092dbb351ccbd1b8a257b93fb03cb6e33cc2d6359b
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -1631,7 +1644,7 @@ entries:
     version: 1.25.4
   - apiVersion: v2
     appVersion: 1.24.3
-    created: "2026-12-14T10:42:46.397858022Z"
+    created: "2026-12-15T01:58:37.558394169Z"
     description: Helm chart for istio control plane
     digest: a196fc82ab7e793c4bd105af0d760171e387a765a3a903bc73c4bb70acd01c7c
     icon: https://istio.io/latest/favicons/android-192x192.png
@@ -1656,7 +1669,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 26.0.5
-    created: "2026-12-14T10:42:46.410145338Z"
+    created: "2026-12-15T01:58:37.570931091Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1698,7 +1711,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: v0.83.0
-    created: "2026-12-14T10:42:46.44782946Z"
+    created: "2026-12-15T01:58:37.608124172Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -1779,7 +1792,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: v1.14.4
-    created: "2026-12-14T10:42:46.467068582Z"
+    created: "2026-12-15T01:58:37.629429906Z"
     dependencies:
     - condition: grafana.enabled
       name: grafana
@@ -1820,7 +1833,7 @@ entries:
   local-path-provisioner:
   - apiVersion: v1
     appVersion: v0.0.31
-    created: "2026-12-14T10:42:46.467652205Z"
+    created: "2026-12-15T01:58:37.630183864Z"
     description: Use HostPath for persistent local storage with Kubernetes
     digest: a614e9f5d36abb2d6a8be4c5c3231888f89492b3c0a200182e9b44b9d7768544
     home: https://github.com/rancher/local-path-provisioner
@@ -1837,7 +1850,7 @@ entries:
   loki:
   - apiVersion: v2
     appVersion: 3.5.0
-    created: "2026-12-14T10:42:46.48116046Z"
+    created: "2026-12-15T01:58:37.646374355Z"
     dependencies:
     - alias: minio
       condition: minio.enabled
@@ -1874,7 +1887,7 @@ entries:
   metallb:
   - apiVersion: v2
     appVersion: v0.15.2
-    created: "2026-12-14T10:42:46.48394171Z"
+    created: "2026-12-15T01:58:37.649088753Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -1906,7 +1919,7 @@ entries:
           description: "Updated the _addon-resizer_ OCI image to [v1.8.20](https://github.com/kubernetes/autoscaler/releases/tag/addon-resizer-1.8.20)."
     apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-14T10:42:46.484968501Z"
+    created: "2026-12-15T01:58:37.650369286Z"
     description: Metrics Server is a scalable, efficient source of container resource
       metrics for Kubernetes built-in autoscaling pipelines.
     digest: 19df2fa9c4c6e1ec4f134da56ae9c3e6b610bfd5674744115c9e9864c5f3debe
@@ -1943,7 +1956,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 2024.11.7
-    created: "2026-12-14T10:42:46.488617425Z"
+    created: "2026-12-15T01:58:37.654007635Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -1974,7 +1987,7 @@ entries:
   moai-inference-framework:
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.868540038Z"
+    created: "2026-12-15T01:58:38.039501409Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2023,7 +2036,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.5.0-rc.1
-    created: "2026-12-14T10:42:46.79207415Z"
+    created: "2026-12-15T01:58:37.963666511Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2084,7 +2097,7 @@ entries:
     version: v0.5.0-rc.1
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.697924093Z"
+    created: "2026-12-15T01:58:37.870232759Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2144,7 +2157,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.617731637Z"
+    created: "2026-12-15T01:58:37.785248065Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2187,7 +2200,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.554333637Z"
+    created: "2026-12-15T01:58:37.719649435Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2231,7 +2244,7 @@ entries:
   moai-inference-preset:
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.877482942Z"
+    created: "2026-12-15T01:58:38.047041288Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2248,7 +2261,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.873534076Z"
+    created: "2026-12-15T01:58:38.044384611Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2265,7 +2278,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.87212536Z"
+    created: "2026-12-15T01:58:38.042990086Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2282,7 +2295,7 @@ entries:
     version: v0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.87086845Z"
+    created: "2026-12-15T01:58:38.041808193Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2299,7 +2312,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.869647202Z"
+    created: "2026-12-15T01:58:38.040613811Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2331,7 +2344,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 7.0.12
-    created: "2026-12-14T10:42:46.884302732Z"
+    created: "2026-12-15T01:58:38.055640779Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2362,7 +2375,7 @@ entries:
     version: 15.6.14
   - apiVersion: v2
     appVersion: 0.3.3
-    created: "2026-12-14T10:42:46.878173909Z"
+    created: "2026-12-15T01:58:38.047624175Z"
     description: 'MongoDB ReplicaSet preconfigured for the Heimdall Responses API
       tiered store (MAF-19708). Self-contained StatefulSet using Docker Hub Official
       library/mongo image. The chart auto-bootstraps the ReplicaSet (rs.initiate +
@@ -2383,7 +2396,7 @@ entries:
   moreh-tt-telemetry:
   - apiVersion: v2
     appVersion: v0.0.4
-    created: "2026-12-14T10:42:46.886567962Z"
+    created: "2026-12-15T01:58:38.056795501Z"
     description: tt-telemetry device exporter
     digest: 54a7450d896ee0f5cf280c583315868909a289d82d9702f76099748a895ba8aa
     name: moreh-tt-telemetry
@@ -2394,7 +2407,7 @@ entries:
   norns:
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.91381512Z"
+    created: "2026-12-15T01:58:38.086092339Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2415,7 +2428,7 @@ entries:
     version: v0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.905270912Z"
+    created: "2026-12-15T01:58:38.077108865Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2436,7 +2449,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.896789196Z"
+    created: "2026-12-15T01:58:38.06718081Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2458,7 +2471,7 @@ entries:
   norns-crd:
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:46.887817451Z"
+    created: "2026-12-15T01:58:38.057751351Z"
     description: Norns; Adaptive Scaler for Inference Workloads
     digest: 8b5053820585f9fcb5e028d54ef096320b9f1c7588e0a5a96d11b1f7b5adccc0
     home: https://github.com/moreh-dev/norns
@@ -2471,7 +2484,7 @@ entries:
     version: v0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:46.887565651Z"
+    created: "2026-12-15T01:58:38.057497748Z"
     description: Norns; Adaptive Scaler for Inference Workloads
     digest: 88ab1756f4dd5fe91628792b5a0f180cfe7a585117ddcc3d2f726842580f5659
     home: https://github.com/moreh-dev/norns
@@ -2484,7 +2497,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.887299621Z"
+    created: "2026-12-15T01:58:38.057258786Z"
     description: Norns; Adaptive Scaler for Inference Workloads
     digest: 5aa52393ea71930880fd4729b7838ed507468c8fdf400d991c7f6a46cef9f37b
     home: https://github.com/moreh-dev/norns
@@ -2505,7 +2518,7 @@ entries:
               url: https://github.com/oauth2-proxy/manifests/pull/300
     apiVersion: v2
     appVersion: 7.8.2
-    created: "2026-12-14T10:42:46.924522394Z"
+    created: "2026-12-15T01:58:38.093593078Z"
     dependencies:
     - alias: redis
       condition: redis.enabled
@@ -2542,7 +2555,7 @@ entries:
   odin:
   - apiVersion: v2
     appVersion: v0.14.0-rc.1
-    created: "2026-12-14T10:42:47.091939748Z"
+    created: "2026-12-15T01:58:38.257090838Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2563,7 +2576,7 @@ entries:
     version: v0.14.0-rc.1
   - apiVersion: v2
     appVersion: v0.13.0
-    created: "2026-12-14T10:42:47.078281928Z"
+    created: "2026-12-15T01:58:38.247077022Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2584,7 +2597,7 @@ entries:
     version: v0.13.0
   - apiVersion: v2
     appVersion: v0.12.0
-    created: "2026-12-14T10:42:47.067323865Z"
+    created: "2026-12-15T01:58:38.234143166Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2605,7 +2618,7 @@ entries:
     version: v0.12.0
   - apiVersion: v2
     appVersion: v0.11.1
-    created: "2026-12-14T10:42:47.056681204Z"
+    created: "2026-12-15T01:58:38.223519085Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2626,7 +2639,7 @@ entries:
     version: v0.11.1
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-14T10:42:47.045582395Z"
+    created: "2026-12-15T01:58:38.211977623Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2647,7 +2660,7 @@ entries:
     version: v0.11.0
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T10:42:47.035526818Z"
+    created: "2026-12-15T01:58:38.198097667Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2668,7 +2681,7 @@ entries:
     version: v0.10.0
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:47.140886984Z"
+    created: "2026-12-15T01:58:38.304139622Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2689,7 +2702,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.0
-    created: "2026-12-14T10:42:47.133862416Z"
+    created: "2026-12-15T01:58:38.299940458Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2710,7 +2723,7 @@ entries:
     version: v0.8.0
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-12-14T10:42:47.129300846Z"
+    created: "2026-12-15T01:58:38.29251889Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2731,7 +2744,7 @@ entries:
     version: v0.7.0
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-12-14T10:42:47.122652133Z"
+    created: "2026-12-15T01:58:38.286956792Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2752,7 +2765,7 @@ entries:
     version: v0.6.0
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:47.116641175Z"
+    created: "2026-12-15T01:58:38.279699805Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2773,7 +2786,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:47.11119226Z"
+    created: "2026-12-15T01:58:38.27350336Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2794,7 +2807,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-14T10:42:47.103971334Z"
+    created: "2026-12-15T01:58:38.268059833Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2815,7 +2828,7 @@ entries:
     version: v0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:47.098862702Z"
+    created: "2026-12-15T01:58:38.263134891Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2836,7 +2849,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:47.024020723Z"
+    created: "2026-12-15T01:58:38.187142182Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -2858,7 +2871,7 @@ entries:
   odin-crd:
   - apiVersion: v2
     appVersion: v0.14.0-rc.1
-    created: "2026-12-14T10:42:46.970211783Z"
+    created: "2026-12-15T01:58:38.135279586Z"
     description: Odin; Inference Service operator for MIF
     digest: 68851a1343ecb5504963e95b5cbf97154d527234e2fa1f22d52f96e9d4aabf10
     home: https://github.com/moreh-dev/odin
@@ -2871,7 +2884,7 @@ entries:
     version: v0.14.0-rc.1
   - apiVersion: v2
     appVersion: v0.13.0
-    created: "2026-12-14T10:42:46.963792369Z"
+    created: "2026-12-15T01:58:38.129421675Z"
     description: Odin; Inference Service operator for MIF
     digest: 132a0142e754f075e4f3838fe166cf02b8625f2bd221587185d4110621fdb42d
     home: https://github.com/moreh-dev/odin
@@ -2884,7 +2897,7 @@ entries:
     version: v0.13.0
   - apiVersion: v2
     appVersion: v0.12.0
-    created: "2026-12-14T10:42:46.959894845Z"
+    created: "2026-12-15T01:58:38.124654965Z"
     description: Odin; Inference Service operator for MIF
     digest: 233e323f0697b2c52ede6a41951de8ddda8732628d28d945facc9c7748d77211
     home: https://github.com/moreh-dev/odin
@@ -2897,7 +2910,7 @@ entries:
     version: v0.12.0
   - apiVersion: v2
     appVersion: v0.11.1
-    created: "2026-12-14T10:42:46.955277952Z"
+    created: "2026-12-15T01:58:38.121123888Z"
     description: Odin; Inference Service operator for MIF
     digest: 26bb4e1b250655eb5781f913d2baddb39680e3f9300d108eabde91defb917e0a
     home: https://github.com/moreh-dev/odin
@@ -2910,7 +2923,7 @@ entries:
     version: v0.11.1
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-14T10:42:46.950392149Z"
+    created: "2026-12-15T01:58:38.116725251Z"
     description: Odin; Inference Service operator for MIF
     digest: ef259a8ccd4dc7fed5296d5ec551800972e831787483209c4cf97b9347a071fd
     home: https://github.com/moreh-dev/odin
@@ -2923,7 +2936,7 @@ entries:
     version: v0.11.0
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T10:42:46.946594838Z"
+    created: "2026-12-15T01:58:38.111967101Z"
     description: Odin; Inference Service operator for MIF
     digest: 0ea7dbcdb2b1eead606af76009cef981392bf632b580a6f302bbf5d2dd2d6a8b
     home: https://github.com/moreh-dev/odin
@@ -2936,7 +2949,7 @@ entries:
     version: v0.10.0
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-12-14T10:42:47.018551986Z"
+    created: "2026-12-15T01:58:38.180217259Z"
     description: Odin; Inference Service operator for MIF
     digest: 4a1884f7ec3e3b5b906527bf44ab7d13d25b73440423c9abc6216fa6686551b5
     home: https://github.com/moreh-dev/odin
@@ -2949,7 +2962,7 @@ entries:
     version: v0.9.0
   - apiVersion: v2
     appVersion: v0.8.0
-    created: "2026-12-14T10:42:47.007024971Z"
+    created: "2026-12-15T01:58:38.169996472Z"
     description: Odin; Inference Service operator for MIF
     digest: 00d06bcffe385875ca1f4065ff7a42a4dc690833c633881cc59796279d29caa8
     home: https://github.com/moreh-dev/odin
@@ -2962,7 +2975,7 @@ entries:
     version: v0.8.0
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-12-14T10:42:46.999076116Z"
+    created: "2026-12-15T01:58:38.16033911Z"
     description: Odin; Inference Service operator for MIF
     digest: feb4107c044aa74e675495e9ba5646ba1a31fe1b11737c416e726bd3daaf8b1a
     home: https://github.com/moreh-dev/odin
@@ -2975,7 +2988,7 @@ entries:
     version: v0.6.0
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-12-14T10:42:46.988591391Z"
+    created: "2026-12-15T01:58:38.152540898Z"
     description: Odin; Inference Service operator for MIF
     digest: df5f0faaacdc82f5c4c815d59772e167312d588eda725f4d6db3e51529139d50
     home: https://github.com/moreh-dev/odin
@@ -2988,7 +3001,7 @@ entries:
     version: v0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-14T10:42:46.979125866Z"
+    created: "2026-12-15T01:58:38.144449243Z"
     description: Odin; Inference Service operator for MIF
     digest: fc36b4985929a60ddf7d47510d3d8824ee469b810d14c6a4b088683154ab0c71
     home: https://github.com/moreh-dev/odin
@@ -3001,7 +3014,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:46.93527678Z"
+    created: "2026-12-15T01:58:38.104067918Z"
     description: Odin; Inference Service operator for MIF
     digest: 205973be4195b5bbab46a16af3ff6868116222e3a3bf72c9534b5224a47a5afa
     home: https://github.com/moreh-dev/odin
@@ -3015,7 +3028,7 @@ entries:
   oxidized:
   - apiVersion: v2
     appVersion: 0.36.0
-    created: "2026-12-14T10:42:47.141469017Z"
+    created: "2026-12-15T01:58:38.304726819Z"
     description: Network device configuration backup with Oxidized
     digest: ddcb5e8c69327f6f0de1afec39898e7f190dfc11dc62ea52f588355c44d5446d
     keywords:
@@ -3045,7 +3058,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 17.1.0
-    created: "2026-12-14T10:42:47.147434023Z"
+    created: "2026-12-15T01:58:38.311268517Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -3077,7 +3090,7 @@ entries:
   redis-sentinel:
   - apiVersion: v2
     appVersion: "8.0"
-    created: "2026-12-14T10:42:47.148789017Z"
+    created: "2026-12-15T01:58:38.312531811Z"
     description: 'Self-contained Redis Sentinel HA chart for the Heimdall Responses
       API tiered store (MAF-19708). One StatefulSet with sidecar redis-sentinel containers,
       bootstrapped via init container scripts. No external operator dependency. Uses
@@ -3095,7 +3108,7 @@ entries:
     version: 8.0.0
   - apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-14T10:42:47.148179952Z"
+    created: "2026-12-15T01:58:38.311971295Z"
     description: 'Self-contained Redis Sentinel HA chart for the Heimdall Responses
       API tiered store (MAF-19708). One StatefulSet with sidecar redis-sentinel containers,
       bootstrapped via init container scripts. No external operator dependency. Uses
@@ -3114,7 +3127,7 @@ entries:
   rook-ceph:
   - apiVersion: v2
     appVersion: v1.16.7
-    created: "2026-12-14T10:42:47.165211516Z"
+    created: "2026-12-15T01:58:38.329648381Z"
     dependencies:
     - name: library
       repository: file://../library
@@ -3130,7 +3143,7 @@ entries:
     version: v1.16.7
   - apiVersion: v2
     appVersion: v1.15.8
-    created: "2026-12-14T10:42:47.161124244Z"
+    created: "2026-12-15T01:58:38.324045682Z"
     dependencies:
     - name: library
       repository: file://../library
@@ -3146,7 +3159,7 @@ entries:
     version: v1.15.8
   - apiVersion: v2
     appVersion: v1.15.1
-    created: "2026-12-14T10:42:47.155989321Z"
+    created: "2026-12-15T01:58:38.320383103Z"
     dependencies:
     - name: library
       repository: file://../library
@@ -3163,7 +3176,7 @@ entries:
   rook-ceph-cluster:
   - apiVersion: v2
     appVersion: v1.15.1
-    created: "2026-12-14T10:42:47.152463532Z"
+    created: "2026-12-15T01:58:38.314714334Z"
     dependencies:
     - name: library
       repository: file://../library
@@ -3188,7 +3201,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 0.37.2
-    created: "2026-12-14T10:42:47.186346392Z"
+    created: "2026-12-15T01:58:38.346147714Z"
     dependencies:
     - condition: minio.enabled
       name: minio
@@ -3222,7 +3235,7 @@ entries:
   tt-dra-plugin:
   - apiVersion: v2
     appVersion: v0.2.2
-    created: "2026-12-14T10:42:47.195039305Z"
+    created: "2026-12-15T01:58:38.35620304Z"
     dependencies:
     - alias: nfd
       condition: nfd.enabled
@@ -3244,7 +3257,7 @@ entries:
     version: v0.2.2
   - apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-14T10:42:47.192865549Z"
+    created: "2026-12-15T01:58:38.352064746Z"
     dependencies:
     - alias: nfd
       condition: nfd.enabled
@@ -3266,7 +3279,7 @@ entries:
     version: v0.2.1
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:47.190753116Z"
+    created: "2026-12-15T01:58:38.350057995Z"
     dependencies:
     - alias: nfd
       condition: nfd.enabled
@@ -3288,7 +3301,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:47.188489306Z"
+    created: "2026-12-15T01:58:38.348087835Z"
     dependencies:
     - alias: nfd
       condition: nfd.enabled
@@ -3311,7 +3324,7 @@ entries:
   tt-topology-scheduler:
   - apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-14T10:42:47.199119547Z"
+    created: "2026-12-15T01:58:38.358917288Z"
     description: 'Second kube-scheduler with the TTTopologyPlacement plugin: gang-schedules
       multi-host Tenstorrent workloads onto fabric-connected hosts (Galaxy/T3K) from
       a static host-connectivity graph, with no Fabric Manager dependency at scheduling
@@ -3329,7 +3342,7 @@ entries:
     version: v0.2.1
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-14T10:42:47.197142468Z"
+    created: "2026-12-15T01:58:38.357951728Z"
     description: 'Second kube-scheduler with the TTTopologyPlacement plugin: gang-schedules
       multi-host Tenstorrent workloads onto fabric-connected hosts (Galaxy/T3K) from
       a static host-connectivity graph, with no Fabric Manager dependency at scheduling
@@ -3347,7 +3360,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-14T10:42:47.195851157Z"
+    created: "2026-12-15T01:58:38.357051669Z"
     description: 'Second kube-scheduler with the TTTopologyPlacement plugin: gang-schedules
       multi-host Tenstorrent workloads onto fabric-connected hosts (Galaxy/T3K) from
       a static host-connectivity graph, with no Fabric Manager dependency at scheduling
@@ -3377,7 +3390,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.44.0-distroless-libc
-    created: "2026-12-14T10:42:47.203565912Z"
+    created: "2026-12-15T01:58:38.363393726Z"
     description: A lightweight, ultra-fast tool for building observability pipelines
     digest: 5150aa848f3a7b2ecb464ec67a3667bf33820faaff66c536412589a4ed132cc5
     home: https://vector.dev/
@@ -3413,7 +3426,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.43.1-distroless-libc
-    created: "2026-12-14T10:42:47.201457629Z"
+    created: "2026-12-15T01:58:38.361128512Z"
     description: A lightweight, ultra-fast tool for building observability pipelines
     digest: 5ecc27c00d936776bc7efa51825232ed2014e947fb326f9de89d66415bf96f49
     home: https://vector.dev/
@@ -3436,4 +3449,4 @@ entries:
     urls:
     - charts/vector-0.39.0.tgz
     version: 0.39.0
-generated: "2026-12-14T10:42:46.241498181Z"
+generated: "2026-12-15T01:58:37.401803882Z"
